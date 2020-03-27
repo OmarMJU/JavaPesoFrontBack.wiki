@@ -1,0 +1,14 @@
+<h1>Características del proyecto</h1>
+
+El proyecto está hecho con
+
+* Java
+* CSS
+* JS
+* Docker
+
+Pero se pretende que en futuras versiones vaya cambiando de tecnologías como NodeJS, ReactJS, TensorFlow, etc.
+Esperemos que esto se logre.
+
+Atte:
+Omar M. Juárez.
